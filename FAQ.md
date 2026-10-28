@@ -18,6 +18,15 @@ Sonic casings unlock with TARDIS loyalty — see [[Sonic Casings]] for the level
 **Where's the atrium ore?**
 Deep underground in the Overworld, mostly below Y 32, and you need an iron pickaxe. With Gallifrey installed, look for Gallifrey's atrium ore instead. See [[Atrium]].
 
+**How do I get to the Wilds?**
+Fly your TARDIS there — it's in the dimension list on the console. See [[The Wilds]].
+
+**Where's Rift Ore?**
+Only in the Wilds, underground (mostly Y −64 to 48). You need a diamond pickaxe. See [[Rift Gear]].
+
+**How do I reload a gun?**
+Pick up an AIT Staser Bolt Magazine and right-click it onto the gun in your inventory. See [[Guns]].
+
 **Does it need to be on the server?**
 Yes — on the server and on every player's game.
 
