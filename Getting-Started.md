@@ -19,7 +19,7 @@ ATA runs on **Fabric** for **Minecraft 1.20.1**. You need:
 
 1. Install Fabric Loader for 1.20.1.
 2. Put ATA and every mod above in your `mods` folder.
-3. Launch. ATA's blocks and items are in their own creative tab, **ATA**.
+3. Launch. ATA's things are in two creative tabs: **ATA: Blocks** and **ATA: Items & Gear**.
 
 ATA has to be installed on **both the server and every player's game**.
 
@@ -28,3 +28,4 @@ ATA has to be installed on **both the server and every player's game**.
 - **Exteriors, desktops and sonic casings** appear in AIT's own menus (the exterior, desktop and sonic settings screens) alongside AIT's built-in ones. There's nothing extra to craft.
 - **Atrium ore** is underground in the Overworld — see [[Atrium]].
 - **Roundels** are made in a crafting table or stonecutter — see [[Roundels and Blocks]].
+- **The Wilds**, Torchwood and Rift Ore are reached by flying your TARDIS to a new dimension — see [[The Wilds]].
