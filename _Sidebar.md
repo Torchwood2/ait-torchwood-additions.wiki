@@ -7,6 +7,7 @@
 - [[Sonic Casings]]
 - [[Atrium]]
 - [[Roundels and Blocks]]
+- [[Torchwood and Chairs]]
 - [[Sounds and GUI Packs]]
 - [[Gallifrey Compatibility]]
 - [[FAQ]]
